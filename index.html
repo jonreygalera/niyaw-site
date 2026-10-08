@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Niyaw — Simple Personal Finance Tracker</title>
+  <meta name="description"
+    content="Niyaw is just a simple personal finance tracker. 100% local, offline-first, and zero setup hassle.">
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/images/app_logo.png">
+</head>
+
+<body>
+
+  <!-- Ambient Glowing Orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <img src="assets/images/app_logo.png" alt="Niyaw Mascot Logo" class="brand-logo">
+        <span class="brand-name">Niyaw</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#privacy">Local-First</a></li>
+        <li><a href="#mascot">Mascots</a></li>
+        <li><a href="#developers">Developers</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="badge">
+      <span>🐱</span> Simple Personal Finance Tracker
+    </div>
+    <h1 class="hero-title">
+      Track. Save. Grow.<br>
+      <span>Just a Tracker.</span>
+    </h1>
+    <p class="hero-subtitle">
+      Just a simple, offline finance tracker. Easily log cash, savings, and daily expenses locally — no bank logins or
+      complex setup needed.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#download-platforms" class="btn-primary">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+        </svg>
+        Download Options
+      </a>
+      <a href="#features" class="btn-secondary">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+          <path
+            d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+        </svg>
+        Explore Features
+      </a>
+    </div>
+
+    <!-- Download Platforms Section -->
+    <div class="download-section" id="download-platforms">
+      <div class="download-heading">⚡ Download Niyaw on:</div>
+      <div class="platform-grid">
+
+        <!-- Google Play Store -->
+        <a href="https://play.google.com/store/apps/details?id=com.mreycode.niyaw" target="_blank" rel="noopener"
+          class="platform-card">
+          <div class="platform-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" style="color: #3ddc84;">
+              <path
+                d="M3.609 1.814L13.792 12 3.61 22.186a1.996 1.996 0 0 1-.61-1.42V3.234c0-.55.225-1.05.609-1.42zM15.206 13.414l2.793-1.616c.7-.404.7-1.192 0-1.596l-2.793-1.616-2.528 2.528 2.528 2.528zM4.793 23.371l9.313-9.313-2.528-2.528L2.26 20.843c.473.818 1.444 1.34 2.533 2.528zM4.793.629C3.704 1.817 2.733 2.339 2.26 3.157l9.318 9.313 2.528-2.528L4.793.629z" />
+            </svg>
+          </div>
+          <div class="platform-info">
+            <span class="platform-label">Android App</span>
+            <span class="platform-name">Google Play</span>
+            <span class="platform-subtext">com.mreycode.niyaw</span>
+          </div>
+        </a>
+
+        <!-- Windows App -->
+        <a href="https://github.com/jonreygalera/niyaw-site/releases/download/v1.0.0/NiyawSetup.exe" target="_blank"
+          rel="noopener" class="platform-card">
+          <div class="platform-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="color: #00adef;">
+              <path
+                d="M0 3.449L9.75 2.1v9.451H0m10.95-9.613L24 0v11.4H10.95M0 12.6h9.75v9.451L0 20.701M10.95 12.6H24V24l-13.05-1.85" />
+            </svg>
+          </div>
+          <div class="platform-info">
+            <span class="platform-label">Windows PC</span>
+            <span class="platform-name">Windows App (.exe)</span>
+            <span class="platform-subtext">github.com/jonreygalera/niyaw-site</span>
+          </div>
+        </a>
+
+        <!-- App Store (No budget label) -->
+        <div class="platform-card disabled">
+          <div class="platform-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" style="color: #a6b1e1;">
+              <path
+                d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.32c.64-.78 1.08-1.85.96-2.93-.93.04-2.06.62-2.73 1.4-.6.69-1.13 1.79-.98 2.85 1.04.08 2.11-.53 2.75-1.32z" />
+            </svg>
+          </div>
+          <div class="platform-info">
+            <span class="platform-label">iOS / macOS</span>
+            <span class="platform-name">App Store</span>
+            <span class="platform-subtext">Sorry, we don't have budget haha 💸</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Feature Graphic Banner -->
+    <div class="graphic-showcase">
+      <img src="assets/images/feature_graphic.png" alt="Niyaw Feature Graphic" class="graphic-img">
+    </div>
+  </section>
+
+  <!-- Core Pillars -->
+  <section class="section" id="privacy">
+    <div class="section-header">
+      <div class="section-tag">Core Principles</div>
+      <h2 class="section-title">Calm, Private & Pure Tracking</h2>
+      <p class="section-subtitle">No ads, no forced sign-ups, and no floating-point rounding errors.</p>
+    </div>
+
+    <div class="pillars-grid">
+      <div class="pillar-card">
+        <div class="pillar-icon">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path
+              d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+        </div>
+        <h3 class="pillar-title">100% Local & Private</h3>
+        <p class="pillar-desc">Your data stays on your device in a local SQLite database. No internet required.</p>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-icon">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path
+              d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+          </svg>
+        </div>
+        <h3 class="pillar-title">Exact Arithmetic</h3>
+        <p class="pillar-desc">Uses exact minor unit integer math. Zero floating-point rounding errors.</p>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-icon">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <h3 class="pillar-title">Mascot Guidance</h3>
+        <p class="pillar-desc">Friendly tips from Niyaw the cat to keep tracking calm and positive.</p>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-icon">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+        </div>
+        <h3 class="pillar-title">Just a Tracker</h3>
+        <p class="pillar-desc">Pure manual tracker. No bank links, no hidden fees, and zero setup friction.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- All Features Grid -->
+  <section class="section" id="features">
+    <div class="section-header">
+      <div class="section-tag">Essential Features</div>
+      <h2 class="section-title">Everything You Need to Track Money</h2>
+      <p class="section-subtitle">Simple built-in tools for accounts, expenses, and savings goals.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-badge-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M3 10h18M7 15h1m4 0h1m-7 4h12a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+        </div>
+        <div class="feature-content">
+          <h4>Multi-Account Management</h4>
+          <p>Track cash, bank accounts, credit cards, and e-wallets in one simple view.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-badge-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+          </svg>
+        </div>
+        <div class="feature-content">
+          <h4>Income & Expense Logs</h4>
+          <p>Record transactions and transfers with automatic account balance recalculations.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-badge-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" />
+            <path d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" />
+          </svg>
+        </div>
+        <div class="feature-content">
+          <h4>Budget Tracker</h4>
+          <p>Set monthly spending limits per category to manage your cash flow easily.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-badge-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path
+              d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+          </svg>
+        </div>
+        <div class="feature-content">
+          <h4>Savings Buckets</h4>
+          <p>Set aside funds toward emergency funds, travel, or special purchases.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-badge-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <div class="feature-content">
+          <h4>Credit Card Statements</h4>
+          <p>Keep track of previous balances, charges, payments, and interest easily.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-badge-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path
+              d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+          </svg>
+        </div>
+        <div class="feature-content">
+          <h4>Subscriptions & Reminders</h4>
+          <p>Stay on top of recurring monthly bills and payment due dates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mascot Inspiration Section -->
+  <section class="section" id="mascot">
+    <div class="section-header">
+      <div class="section-tag">Meet the Inspiration</div>
+      <h2 class="section-title">The Real Cats Behind Niyaw</h2>
+      <p class="section-subtitle">Inspired by our real feline companions bringing calm to everyday budgeting.</p>
+    </div>
+
+    <div class="cats-grid">
+      <div class="cat-card">
+        <div class="cat-img-wrapper">
+          <img src="assets/images/cat_mio.jpg" alt="Cat Mio">
+        </div>
+        <div class="cat-info">
+          <div class="cat-name">Mio</div>
+          <div class="cat-role">The Calm Planner</div>
+          <p class="cat-desc">Keeps budget limits clear and tracking stress-free.</p>
+        </div>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-img-wrapper">
+          <img src="assets/images/cat_mochi.jpg" alt="Cat Mochi">
+        </div>
+        <div class="cat-info">
+          <div class="cat-name">Mochi</div>
+          <div class="cat-role">The Goal Cheerleader</div>
+          <p class="cat-desc">Cheers on your target savings goals every step of the way.</p>
+        </div>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-img-wrapper">
+          <img src="assets/images/cat_shanghai.JPG" alt="Cat Shanghai">
+        </div>
+        <div class="cat-info">
+          <div class="cat-name">Shanghai</div>
+          <div class="cat-role">The Balance Guardian</div>
+          <p class="cat-desc">Guards 100% device data privacy and exact math.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="developers">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <img src="assets/images/app_logo.png" alt="Niyaw Logo" width="32" height="32" style="border-radius: 8px;">
+        <span class="brand-name" style="font-size: 1.2rem;">Niyaw</span>
+      </div>
+
+      <div class="developer-links">
+        <span class="dev-title">Created & Developed by:</span>
+        <div class="dev-badges">
+          <a href="https://jonreygalera.vercel.app" target="_blank" rel="noopener" class="dev-card">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path
+                d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+            </svg>
+            Jon Rey Galera
+            <span class="dev-url">jonreygalera.vercel.app</span>
+          </a>
+          <a href="https://adelynnemalubay.vercel.app" target="_blank" rel="noopener" class="dev-card">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path
+                d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+            </svg>
+            Adelynne Malubay
+            <span class="dev-url">adelynnemalubay.vercel.app</span>
+          </a>
+        </div>
+      </div>
+
+      <p class="footer-text">
+        © 2026 Niyaw Team. All rights reserved. • Built with Flutter & 100% local privacy.<br>
+        Contact: <a href="mailto:jonreygalera@gmail.com"
+          style="color: var(--primary-dark); font-weight: 600; text-decoration: none;">jonreygalera@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>
